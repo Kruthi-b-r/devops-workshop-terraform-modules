@@ -1,3 +1,6 @@
+variable "instance_name"{
+type=string
+}
 variable "ami_id" {
   description = "Linux AMI ID in the selected AWS region, compatible with the instance type."
   type        = string
